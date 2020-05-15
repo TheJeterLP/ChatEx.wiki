@@ -7,14 +7,14 @@ If you chat normally, the message is only displayed on the server the player cur
 But if the player starts his message with an ! infront of it, the message gets displayed on EVERY server where chatex is installed with bungeecord mode enabled.
 
 So for example you have a server network with 4 servers setup like this:
-Server1:
-    ChatEx installed with bungeecord enabled.
-Server2:
-    ChatEx installed with bungeecord enabled.
-Server3:
-    ChatEx installed with bungeecord disabled.
-Server4:
-    No ChatEx installed.
+* Server1:
+    * ChatEx installed with bungeecord enabled.
+* Server2:
+    * ChatEx installed with bungeecord enabled.
+* Server3:
+    * ChatEx installed with bungeecord disabled.
+* Server4:
+    * No ChatEx installed.
 
 When the Player chats on server1 with a !, the message gets sent to server1 and server2. Same for Server2.
 When the player chats on server3 with a !, the message will only be seen on server3.
