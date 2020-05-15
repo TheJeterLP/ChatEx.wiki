@@ -1,7 +1,6 @@
 This is the standard Configuration generated on your first start:
 
     check-for-updates: true
-    automatic-download-update: true
     bungeecord: false
     message-format: '%prefix%player%suffix: %message'
     global-message-format: '&9[%world] %prefix%player%suffix: &e%message'
