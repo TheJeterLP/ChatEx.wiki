@@ -13,8 +13,8 @@ This is the standard Configuration generated on your first start:
     Ads:
       Enabled: true
       Bypass:
-      - 127.0.0.1
-      - my-domain.com
+      - '127.0.0.1'
+      - 'my-domain.com'
       Log: true
     AntiSpam:
       Seconds: 5
