@@ -1,4 +1,6 @@
-ChatEx hooks into PlaceholderAPI if installed, so every placeholder supported by PlaceholderAPI, is supported by ChatEx too.
+ChatEx hooks into PlaceholderAPI if installed, so every placeholder supported by PlaceholderAPI , is supported by ChatEx too.
+
+All placeholders from PlaceholderAPI are listed here: [PlaceholderAPI wiki](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/Placeholders)
 
 Direct placeholders from ChatEx are:
 
