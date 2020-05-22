@@ -20,7 +20,7 @@ Example message: `Please join not(.)existing(.)com Free op we offer you now 100%
 4. Score the message in a found length over message length ratio: In our example `30/76` = 0.39.
 5. If the url contains a top level ending multiply the score by 4. In our example `0.39*4 = 1.58`.
 
-Our example message has a score of **1.58** and would be blocked by default.
+Our example message has a score of **1.58** and would be blocked with the default Config.
 
 # Options
 
