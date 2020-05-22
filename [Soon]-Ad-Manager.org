@@ -24,6 +24,7 @@ Our example message has a score of *1.58* and would be blocked with the default 
 
 * Options
 
+*** Ads.Threshold.Block
 The players score will be increased by the messages score if the players score is bigger than the threshold the message will be blocked
 
 ```Yaml
@@ -32,7 +33,8 @@ Ads:
   Threshold:
     Block: 0.3
 ```
-else the players score will be reduced by the =Reduce Threshold=
+*** Ads.Threshold.ReduceThreshold
+The players score will be reduced by the =Reduce Threshold=
 
 ```Yaml
 #config.yml
@@ -40,7 +42,8 @@ Ads:
   Threshold:
     ReduceThreshold: 0.1
 ```
-The message get analyzed near a =.= or =,= in range of =MaxLinkLength=:
+*** Ads.Threshold.MaxLinkLength
+The message get analyzed near a "." or "," in range of =MaxLinkLength=:
 ```Yaml
 #config.yml
 Ads:
