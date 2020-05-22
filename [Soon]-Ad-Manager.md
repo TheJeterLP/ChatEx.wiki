@@ -1,17 +1,17 @@
 # Config
 You can enable/disable the Smart Ad Manager in the config:
 ```Yaml
+#config.yml
 Ads:
   SmartManager: false or true
 ```
 _If you change the Config while the server is running execute `/chatex reload` to reload the Config_
-***
 
 # Functionality
 ### Disabled:
 If disabled every message will be blocked wich contains a simple url pattern.
 ### Enabled:
-If enabled a player has a constant violation score, the score will grow per message will be modified and analyzed as followed:
+If enabled a player has a constant violation score, the score will grow per message and is calculatet as followed:
 
 Example message: `Hi, join my guild with /g join myGuild`
 1. replace any kind of characters which could be used to bypass the check. The message will be changed to: _Hi.join my guild with /g join myGuild_
@@ -19,3 +19,35 @@ Example message: `Hi, join my guild with /g join myGuild`
 3. Test for top level domain endings. In our example: none found
 4. Score the message in a found length over message length ratio: In our example `7/38` = 0.18.
 5. If the url contains a top level ending multiply the score by 4. In our example not.
+Our example message has a score of 0.18.
+
+# Options
+
+The players score will be increased by the messages score if the players score is bigger than the threshold
+
+```Yaml
+#config.yml
+Ads:
+  Threshold:
+    Block: 0.3
+```
+the message will be blocked else the players score will be reduced by the `Reduce Threshold`
+
+```Yaml
+#config.yml
+Ads:
+  Threshold:
+    ReduceThreshold: 0.1
+```
+The message get analyzed near a `.` or `,` in range of:
+```Yaml
+#config.yml
+Ads:
+  Threshold:
+    MaxLinkLength: 10
+```
+e.g.: 
+* Length of 10 `My name is Jeter, join my guild with /g join myGuild` -> `My nameisJeter.join my guild with /g join myGuild`
+* With a length of 15 `My name is Jeter, join my guild with /g join myGuild` -> `MynameisJeter.join my guild with /g join myGuild`
+
+A higher length causes a higher score and more (false-)positives a lower length means less detections
