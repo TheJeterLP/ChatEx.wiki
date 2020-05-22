@@ -5,7 +5,7 @@ You can enable/disable the Smart Ad Manager in the config:
 Ads:
   SmartManager: false or true
 ```
-_If you change the Config while the server is running execute `/chatex reload` to reload the Config_
+/If you change the Config while the server is running execute/ =/chatex reload= /to reload the Config/
 
 * Functionality
 *** Disabled:
