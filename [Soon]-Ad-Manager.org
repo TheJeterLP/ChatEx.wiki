@@ -11,22 +11,13 @@ Ads:
 *** Disabled:
 If disabled every message will be blocked wich contains a simple url pattern.
 *** Enabled:
-If enabled a player has a constant violation score, the score will grow per message and is calculatet as followed:
-
-Example message: /Please join not(.)existing(.)com Free op we offer you now 100% free premium!/
-1. replace any kind of characters which could be used to bypass the check. The message will be changed to: /Pleasejoinnot.existing.comFree op we offer you now 100% free premium!/
-2. find url like patterns. In our example message it will find: /Pleasejoinnot.existing.comFree/
-3. Test for top level domain endings. In our example: /com/
-4. Score the message in a found length over message length ratio: In our example =30/76 = 0.39=.
-5. If the url contains a top level ending multiply the score by 4. In our example =0.39*4 = 1.58=.
-
-Our example message has a score of *1.58* and would be blocked with the default Config.
+If enabled the plugin uses a more complicated attempt to score a message.
+Each player has a score which gets increased/decreased per message a normal chatting player has a low and balanced score, a player who tries to advertises has a very high score.
 
 * Options
-
+/This options only effect the SmartManager/
 *** Ads.Threshold.Block
-The players score will be increased by the messages score if the players score is bigger than the threshold the message will be blocked
-
+If the players score is bigger than the =threshold= the message will be blocked
 ```Yaml
 #config.yml
 Ads:
@@ -34,8 +25,7 @@ Ads:
     Block: 0.3
 ```
 *** Ads.Threshold.ReduceThreshold
-The players score will be reduced by the =Reduce Threshold=
-
+The players score will be reduced by the =ReduceThreshold= for each message:
 ```Yaml
 #config.yml
 Ads:
@@ -50,14 +40,11 @@ Ads:
   Threshold:
     MaxLinkLength: 10
 ```
-e.g.: 
-- Length 10 /My name is Jeter, join my guild with /g join myGuild/ -> /My nameisJeter.join my guild with /g join myGuild/
-- Length 15 /My name is Jeter, join my guild with /g join myGuild/ -> /MynameisJeter.join my guild with /g join myGuild/
-
-A higher length causes a higher score and more (false-)positives a lower length means less detections
+A higher length causes a higher score and more (false-)positives a lower length means lower scores and less detections.
 
 * Tests
 We tested both ad managers (SmartManager and SimpleManager) with =1893= real player messages and default settings.
+Here are the results:
 ||False %|False n|
 |SmartManager| 1.3%| 26|
 |SimpleManager| 3.3%| 64|
