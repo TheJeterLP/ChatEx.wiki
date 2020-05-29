@@ -97,9 +97,31 @@ You can get it with:
 ChatExAPI chatExAPI = new ChatExAPI();
 ```
 
+## ChatExAPI
+```Java
+String permissionHandlerName = chatExAPI.getPermissionHandlerName();
+
+AntiSpamManager antiSpamManager = chatExAPI.getAntiSpamManager();
+
+String prefix = chatExAPI.getPrefix(Player p);
+
+String Suffix = chatExAPI.getSuffix(Player p);
+
+String[] groupNames = chatExAPI.getGroupNames(Player p);
+
+String messageFormat = chatExAPI.getMessageFormat(Player p);
+
+String globalMessageFormat = chatExAPI.getGlobalMessageFormat(Player p);
+```
+
 ## AntiSpamManager
 The AntiSpamManager contains information about the players cooldown.
 You can get it with:
 ```Java
 AntiSpamManager antiSpamManager = chatExAPI.getAntiSpamManager();
+```
+You can get a players remaining mute time with:
+```Java
+long timeInSeconds = antiSpamManager.getRemainingSeconds(Player player); //returns the remaining cooldown in seconds
+long timeInMillis = antiSpamManager.getRemainingMillis(Player player); //return the remaining cooldown in milliseconds
 ```
