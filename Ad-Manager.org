@@ -32,6 +32,13 @@ Ads:
   Threshold:
     ReduceThreshold: 0.1
 ```
+*** Ads.ReplaceCommas
+Should commas (",") be replaced with "." for the analyzing process? (This could help to detect bypass attempts like): /join myserver,com/:
+```Yaml
+#config.yml
+Ads:
+  ReplaceCommas: false
+```
 *** Ads.Threshold.MaxLinkLength
 The message get analyzed near a "." or "," in range of =MaxLinkLength=:
 ```Yaml
@@ -41,7 +48,6 @@ Ads:
     MaxLinkLength: 10
 ```
 A higher length causes a higher score and more (false-)positives a lower length means lower scores and less detections.
-
 *** Ads.SmartConfig.DomainEndings
 The domain endings the SmartManager reacts with a multiplication of a score resulting in a higher score.
 ```Yaml
@@ -53,7 +59,6 @@ Ads:
       - net
       (...)
 ```
-
 *** Ads.SmartConfig.Multiplier
 The multiplier of the score if the domain, which the SmartManager detected, contains an ending from the domain endings.
 ```Yaml
@@ -62,7 +67,14 @@ Ads:
   SmartConfig:
     Multiplier: 4
 ```
-
+*** Ads.SmartConfig.UnMultiplier
+The multiplier of the score if the domain, which the SmartManager detected, does *NOT* contains an ending from the domain endings.
+```Yaml
+#config.yml
+Ads:
+  SmartConfig:
+    UnMultiplier: 1
+```
 * Tests
 We tested both ad managers (SmartManager and SimpleManager) with =1893= real player messages and default settings.
 Here are the results:
