@@ -40,7 +40,7 @@ To include the ChatEx API in other waysread this site: [Jitpack - ChatEx](https:
 ChatEx includes the following events which you can handle as normal bukkit events:
 
 ### PlayerUsesRangeModeEvent
-This event gets fired if a player uses the rangemod (! at the start of the message).
+This event gets fired if a player uses the rangemode.
 ```Java
 @EventHandler
 public void onEvent(PlayerUsesRangeModeEvent event){
