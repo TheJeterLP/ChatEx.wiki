@@ -51,6 +51,18 @@ public void onEvent(PlayerUsesRangeModeEvent event){
 ```
 If this event is cancelled the message will not be sent.
 
+### PlayerUsesGlobalChatEvent (Not in current release only in dev-builds)
+This event gets fired if a player uses the global-chat.
+```Java
+@EventHandler
+public void onEvent(PlayerUsesGlobalChatEvent event){
+   event.getPlayer();                //returns the player which fired the event
+   event.getMessage();               //returns the message which the player wrote
+   event.setMessage(String message); //set the message the player will send
+}
+```
+
+
 ### MessageContainsBlockedWordEvent
 This event gets fired if a player writes a word from the `BlockedWords` section in the [config.yml](https://github.com/TheJeterLP/ChatEx/wiki/Configuration)
 ```Java
