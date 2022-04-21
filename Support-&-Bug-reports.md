@@ -1,6 +1,6 @@
 # Support
-I am providing support on the [M.O.S.S Discord community](https://discord.gg/casfFyh).
-There is a channel named chatex for support.
+I am providing support on the [Chat ex Discord Server](https://discord.gg/bMvp64hu).
+There is a channel named support.
 
 Please do NOT use this channel for BugReports, only if you have questions regarding chatex.
 
