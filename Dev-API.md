@@ -51,7 +51,7 @@ public void onEvent(PlayerUsesRangeModeEvent event){
 ```
 If this event is cancelled the message will not be sent.
 
-### PlayerUsesGlobalChatEvent (Not in current release only in dev-builds)
+### PlayerUsesGlobalChatEvent
 This event gets fired if a player uses the global-chat.
 ```Java
 @EventHandler
