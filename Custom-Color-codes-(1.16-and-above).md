@@ -15,4 +15,4 @@ If you have keys with special symbols quote them (e.g: &g -> "&g") to use them i
 So if you have ```"&g": '#00ff00'``` in your config in game you can use `&g`!
 
 ### Direct use
-You can also write your colors directly in the messages e.g: `&#00ff00 This is Green &#ff0000 This is Red`, the format for this is `&#xxxxxx` (x represents any hex value).
+You can also write your colors directly in the messages e.g: `#00ff00 This is Green #ff0000 This is Red`, the format for this is `#xxxxxx` (x represents any hex value).
